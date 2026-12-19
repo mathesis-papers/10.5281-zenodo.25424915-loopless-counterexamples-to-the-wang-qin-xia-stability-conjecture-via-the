@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Loopless counterexamples to the Wang–Qin–Xia stability conjecture via the Wang–Gao construction"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wqx-loopless-stability-refutation?version=3"
+license: "CC-BY-4.0"

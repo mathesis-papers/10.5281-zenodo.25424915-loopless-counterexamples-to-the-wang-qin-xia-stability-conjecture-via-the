@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:wqx-loopless-stability-refutation:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0aacdc2f6f60bee6af4900526992a3611b700d32",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0aacdc2f6f60bee6af4900526992a3611b700d32/D5/S3/Combinatorics/Graph/Products/WangQinXiaLooplessStabilityRefutation.lean"
+      },
+      "lineage": "collected:wqx-loopless-stability-refutation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wqx-loopless-stability-refutation",
+      "scope": "in_scope",
+      "statement": "For every $m\\ge3$, $G_m$ is stable and the loopless pair $(G_m,P_4)$ is\nnontrivially unstable.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Loopless counterexamples to the Wang–Qin–Xia stability conjecture via the Wang–Gao construction",
+      "toolchain": null,
+      "version": 3,
+      "work": "wqx-loopless-stability-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:wqx-loopless-stability-refutation:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0aacdc2f6f60bee6af4900526992a3611b700d32",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0aacdc2f6f60bee6af4900526992a3611b700d32/D5/S3/Combinatorics/Graph/Products/WangQinXiaLooplessStabilityRefutation.lean"
+      },
+      "lineage": "collected:wqx-loopless-stability-refutation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wqx-loopless-stability-refutation",
+      "scope": "in_scope",
+      "statement": "For each $m\\ge3$, $(G_m,P)$ is a nontrivially unstable loopless pair for\nwhich every $P$-automorphism of $G_m$ is diagonal. Here a $P$-automorphism\nis a tuple $(\\alpha_z)_{z\\in V(P)}$ of permutations of $V(G_m)$ satisfying\n$x\\sim y$ if and only if $\\alpha_z(x)\\sim\\alpha_w(y)$ whenever $z\\sim w$ in\n$P$. Diagonal means that all permutations in the tuple coincide.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Loopless counterexamples to the Wang–Qin–Xia stability conjecture via the Wang–Gao construction",
+      "toolchain": null,
+      "version": 3,
+      "work": "wqx-loopless-stability-refutation"
+    }
+  ]
+}

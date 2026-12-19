@@ -1,0 +1,213 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Loopless counterexamples to the Wang--Qin--Xia stability conjecture via the Wang--Gao construction},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Direct products of graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Loopless counterexamples to the Wang--Qin--Xia stability conjecture via the Wang--Gao construction}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{16 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute Wang, Qin and Xia's Conjecture~1.3 (arXiv:2509.26170v2, p.~2)
+by extending the looped construction of Wang and Gao (2026, \cite[\S5]{wg})
+to loopless graph pairs. For every $m\ge3$ we construct a stable loopless
+graph on $4m$ vertices whose pair with the four-vertex path is nontrivially
+unstable. A complete-graph factor preserves the coordinate mixer,
+neighborhood inclusion controls stability, and an independence bound
+excludes common direct factors.
+\end{abstract}
+
+\section{The conjecture and the construction}
+Wang, Qin and Xia \cite[Conjecture~1.3, p.~2]{wqx} conjectured that a nontrivial
+pair $(G,H)$ of loopless graphs with $H$ bipartite is stable if and only if
+$G$ is stable. Their Theorem~1.4(a) proves that stability of the pair implies
+stability of $G$. We refute the other implication with the same bipartite
+factor $P_4$ for an infinite family of first factors.
+
+All graphs are finite and undirected, with no parallel edges. The direct product
+$G\times H$ has vertex set $V(G)\times V(H)$, with both coordinates required to
+be adjacent for a product edge. A pair is stable if every product automorphism
+acts as $(g,h)\mapsto(\alpha(g),\beta(h))$ with $\alpha\in\operatorname{Aut}(G)$
+and $\beta\in\operatorname{Aut}(H)$; a graph $G$ is stable if $(G,K_2)$ is stable.
+As in \cite[Definition~1.1]{wqx}, a nontrivial pair consists of connected,
+twin-free, direct-coprime graphs with exactly one bipartite factor. Twin-free
+means that distinct vertices have different adjacency neighborhoods. Direct
+coprimality excludes a common factor of order greater than one; loops are
+allowed in the hypothetical common factor and both cofactors.
+
+Write $[m]=\{1,\dots,m\}$, $T=\{0,1\}$, and let $R(a,b)$ mean $a=1$ or $b=1$.
+On $[m]\times T\times T$ define the graph $G_m$ by
+\begin{equation}\label{eq:graph}
+ (t,a,b)\sim(u,c,d)\quad\Longleftrightarrow\quad
+ t\ne u,\quad R(a,d),\quad R(c,b).
+\end{equation}
+Write the path $P$ with parts $\{L_0,L_1\}$ and $\{U_0,U_1\}$, with
+$L_i\sim U_j$ exactly when $R(i,j)$. Its edges form the path
+$L_0,U_1,L_1,U_0$. The graph $G_m$ is $K_m\times\Delta$, where $\Delta$ is the
+four-vertex graph on $T^2$ with the two $R$ conditions in \eqref{eq:graph}.
+Wang and Gao \cite[Definition~5.1 and Lemmas~5.2--5.4]{wg} give this $\Delta$,
+the same path $P$, and a mixer on $\Delta\times P$. Their first factor
+$\Delta$ has loops. Taking the extra $K_m$ factor removes all loops while
+retaining the mixer; we prove stability of the new first factor and verify
+coprimality. The factor-loopless hypothesis of their Theorem~1.3 excludes
+this construction. Indeed, $\Delta$ has loops and is direct-prime by their
+Lemma~5.3. Also $K_m$ is direct-prime in the loops-allowed category: a
+nontrivial factorization would require a loopless factor, and two distinct
+vertices sharing that coordinate would not be adjacent. Thus $G_m$ has a
+direct-prime factorization with a looped factor. The first version of
+the conjecture \cite[Conjecture~1.3]{wqxv1} allowed loops and is already
+refuted by their example. The second version imposes looplessness.
+Wang's subsequent fibre-prime criterion \cite[Corollary~4.7]{wangfibre}
+also excludes our family: the ordered double cover of $G_m$ is the fibre
+product of the ordered double covers of $K_m$ and $\Delta$, obtained by
+identifying their layer coordinates. Both covers are connected, twin-free
+and have more than one vertex in each layer. For $K_m$ this follows from
+$m\ge3$, and for $\Delta$ it follows from its distinct neighborhoods and
+the universal vertex $(1,1)$ on each opposite layer.
+
+\section{Stability of the first factor and instability of the pair}
+
+\begin{theorem}\label{thm:main}
+For every $m\ge3$, $G_m$ is stable and the loopless pair $(G_m,P_4)$ is
+nontrivially unstable.
+\end{theorem}
+
+\begin{proof}
+For each index $t$, write $A_t,B_t,C_t,D_t$ for the vertices with bit pairs
+$00,01,10,11$, respectively. The $D_t$ form a clique, and $D_t$ is adjacent
+to every vertex of every other index. This proves connectedness and exhibits
+a triangle when $m\ge3$. The path is connected, bipartite and twin-free.
+
+\emph{Neighborhoods.} Writing $N$ for the neighborhood in $G_m$, we have
+\begin{equation}\label{eq:order}
+ N(t,a,b)\subseteq N(u,c,d)
+ \quad\Longleftrightarrow\quad t=u,\ a\le c,\ b\le d.
+\end{equation}
+If $t\ne u$, then $D_u$ lies in the first neighborhood but not the second.
+For a fixed index $t$, choose $k\ne t$. Adjacency to $C_k$ tests the first bit
+and adjacency to $B_k$ tests the second. Conversely, increasing either bit
+preserves every adjacency by \eqref{eq:graph}. Thus $G_m$ is twin-free and
+neighborhood inclusion gives a disjoint union of diamonds, one per index,
+with $A_t$ at the bottom and $D_t$ at the top.
+
+\emph{Stability of $G_m$.} In $G_m\times K_2$ two vertices in the same layer
+have a common neighbor in the other layer: choose $D_k$ with $k$ different
+from both indices. Therefore an automorphism sends each whole layer to a
+single layer, and the two images are distinct because edges join the layers.
+On the first coordinates its restrictions are permutations $\alpha$ and
+$\beta$ of $V(G_m)$, with
+\[
+ x\sim y \quad\Longleftrightarrow\quad \alpha(x)\sim\beta(y).
+\]
+In particular $N(\alpha(x))=\beta(N(x))$ and, by symmetry,
+$N(\beta(x))=\alpha(N(x))$. Each permutation preserves the diamond order.
+Let $p,q$ be their permutations of the diamonds. Within each diamond they
+either fix or interchange the middle types; denote these bits by $e_t,f_t$
+for $\alpha,\beta$, respectively. For $t\ne u$ the adjacency $A_t\sim D_u$
+forces $p(t)\ne q(u)$, so $p(t)=q(t)$ since $q$ is a permutation.
+For $t\ne u$ the adjacency $B_t\sim B_u$ forces $e_t=f_u$: at different
+indices two middle types are adjacent exactly when the types agree.
+With a third index $k$ different from $t,u$ we have $e_t=f_k=e_u$; and
+for each $u$ an index $t\ne u$ gives $f_u=e_t$. Thus the two restrictions
+coincide, and their common permutation is an automorphism of $G_m$.
+Together with the layer permutation this gives the required componentwise
+form.
+
+\emph{Coprimality.} An independent set in $G_m$ containing a $D_t$ stays at
+index $t$, so has at most four vertices. Otherwise it contains at most $m$
+vertices of type $A$ and at most one of each of types $B,C$, since each of
+those types forms a clique. The resulting bound $m+2$ is attained by all
+$A_t$ together with $B_1,C_1$.
+A common factor $F$ of order greater than one must have order two or four
+because it divides $|V(P)|=4$. For order four, $P\cong J\times F$ with
+$|V(J)|=1$; $J$ must have a loop so that $P$ has an edge, and hence $F\cong P$.
+Any graph with a bipartite direct factor is bipartite by projection, whereas
+$G_m$ has a triangle. For order two, suppose $F$ has both loops. Its
+two-vertex cofactor in $P$ must be loopless and have an edge, hence is $K_2$.
+Then the only possibilities for the product are a matching of two edges
+or $K_{2,2}$, according as the off-diagonal edge of $F$ is absent or present.
+Neither is $P$. Thus $F$ has a vertex without a loop, whose slice in any
+factorization of $G_m$ would be independent of size $2m>m+2$. This rules out
+the last possibility.
+
+In fact $P\cong K_2\times F_0$, where $F_0$ is the two-vertex graph with
+adjacency relation $R$. The isomorphism sends $L_i$ to $(0,i)$ and $U_i$
+to $(1,i)$. Thus $P$ is composite in the loops-allowed category, contrary
+to the assertion in \cite[Lemma~5.4]{wg}. Their coprimality conclusion for
+$(\Delta,P)$ still follows from the primeness of $\Delta$: a common factor
+would have to be isomorphic to $\Delta$, which has order four and loops,
+whereas an order-four factor of the path must be isomorphic to the path.
+
+\emph{Instability of the pair.} The Wang--Gao mixer lifts by fixing $t$:
+\[
+ ((t,a,b),L_i)\longmapsto ((t,a,i),L_b),\qquad
+ ((t,a,b),U_j)\longmapsto ((t,j,b),U_a).
+\]
+It is an involution. On endpoints $((t,a,b),L_i)$ and $((u,c,d),U_j)$,
+the adjacency conditions $t\ne u$, $R(a,d)$, $R(c,b)$, $R(i,j)$ become
+$t\ne u$, $R(a,d)$, $R(j,i)$, $R(b,c)$, equivalent by symmetry of $R$.
+There are no same-side edges. The first output coordinate above $L_i$
+depends on $i$ even for a fixed first input coordinate; thus the map is not
+componentwise. This completes the counterexample.
+\end{proof}
+
+\begin{corollary}
+For each $m\ge3$, $(G_m,P)$ is a nontrivially unstable loopless pair for
+which every $P$-automorphism of $G_m$ is diagonal. Here a $P$-automorphism
+is a tuple $(\alpha_z)_{z\in V(P)}$ of permutations of $V(G_m)$ satisfying
+$x\sim y$ if and only if $\alpha_z(x)\sim\alpha_w(y)$ whenever $z\sim w$ in
+$P$. Diagonal means that all permutations in the tuple coincide.
+\end{corollary}
+\begin{proof}
+For each edge $zw$ of $P$, the two permutations $\alpha_z,\alpha_w$
+satisfy the two-layer adjacency condition in the stability proof, so they
+coincide. Connectedness of $P$ makes the whole tuple diagonal. Theorem~\ref{thm:main}
+gives nontrivial instability. This extends the affirmative answer of Wang
+and Gao \cite[Question~5.6]{wg} to pairs without loops.
+\end{proof}
+
+
+\paragraph{Scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/0aacdc2f6f60bee6af4900526992a3611b700d32/D5/S3/Combinatorics/Graph/Products/WangQinXiaLooplessStabilityRefutation.lean}{Lean source},
+\texttt{result} refutes the universal conjecture using $m=3$, and the private
+declaration \texttt{loopless\_family\_stable\_nontrivially\_unstable} proves
+the family for all $m\ge3$. The attaining independent set, explicit path
+factorization, corollary on path automorphisms and comparisons with the
+factor-loopless and fibre-prime theorems are written arguments. The
+corollary uses the two-fold diagonality proved by \texttt{tf\_diagonal}.
+
+\begin{thebibliography}{9}
+\bibitem{wqx} X. Wang, Y.-L. Qin, and B. Xia,
+\emph{The existence of unexpected automorphisms in direct product graphs},
+arXiv:2509.26170v2 (2026). \url{https://arxiv.org/abs/2509.26170v2}.
+\bibitem{wg} X. Wang and X. Gao, \emph{Stability of nontrivial graph pairs},
+arXiv:2606.02203v1 (2026). \url{https://arxiv.org/abs/2606.02203v1}.
+\bibitem{wqxv1} X. Wang, Y.-L. Qin, and B. Xia,
+\emph{The existence of unexpected automorphisms in direct product graphs},
+arXiv:2509.26170v1 (2025). \url{https://arxiv.org/abs/2509.26170v1}.
+\bibitem{wangfibre} X. Wang, \emph{Fibre factorization and automorphisms of direct products of bipartite graphs},
+arXiv:2611.00775v1 (2026). \url{https://arxiv.org/abs/2611.00775v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

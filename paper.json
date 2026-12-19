@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 60516,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b4c72d8ac93ba3dc35922fcae7f39fecc81d3702ff10b105905e186c8c4d0567",
+      "sha256": "b4c72d8ac93ba3dc35922fcae7f39fecc81d3702ff10b105905e186c8c4d0567"
+    },
+    "source": {
+      "bytes": 9016,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "bef5ce93c2446d4d8c671601355712bd5f350384ef02e08f10dd45d5a09aa44b",
+      "sha256": "bef5ce93c2446d4d8c671601355712bd5f350384ef02e08f10dd45d5a09aa44b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Wang, Qin and Xia's Conjecture 1.3 (arXiv:2509.26170v2, p. 2) by extending the looped construction of Wang and Gao (2026, Section 5) to loopless graph pairs. For every m ≥ 3 we construct a stable loopless graph on 4m vertices whose pair with the four-vertex path is nontrivially unstable. A complete-graph factor preserves the coordinate mixer, neighborhood inclusion controls stability, and an independence bound excludes common direct factors.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "0aacdc2f6f60bee6af4900526992a3611b700d32",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/0aacdc2f6f60bee6af4900526992a3611b700d32/D5/S3/Combinatorics/Graph/Products/WangQinXiaLooplessStabilityRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 60516,
+      "sha256": "b4c72d8ac93ba3dc35922fcae7f39fecc81d3702ff10b105905e186c8c4d0567",
+      "url": "/api/v1/collected-papers/wqx-loopless-stability-refutation/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T17:48:48.642623575Z",
+    "record": "wqx-loopless-stability-refutation",
+    "repository_name": "10.5281-zenodo.25424915-loopless-counterexamples-to-the-wang-qin-xia-stability-conjecture-via-the",
+    "source": {
+      "bytes": 9016,
+      "sha256": "bef5ce93c2446d4d8c671601355712bd5f350384ef02e08f10dd45d5a09aa44b",
+      "url": "/api/v1/collected-papers/wqx-loopless-stability-refutation/files/source?version=3"
+    },
+    "title": "Loopless counterexamples to the Wang–Qin–Xia stability conjecture via the Wang–Gao construction",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T17:48:48.642623575Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "wqx-loopless-stability-refutation"
+  }
+}

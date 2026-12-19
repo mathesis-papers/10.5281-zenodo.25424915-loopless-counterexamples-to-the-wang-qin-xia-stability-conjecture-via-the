@@ -1,0 +1,4 @@
+P4: 4 of 64 ordered labelled two-vertex factor pairs match; each matching second factor has a loopless vertex.
+m=3: independence number 5; 12 diagonal pairs among 48 left candidates; 2304 mixer adjacency pairs.
+m=4: independence number 6; 48 diagonal pairs among 384 left candidates; 4096 mixer adjacency pairs.
+m=5: independence number 7; 240 diagonal pairs among 3840 left candidates; 6400 mixer adjacency pairs.
